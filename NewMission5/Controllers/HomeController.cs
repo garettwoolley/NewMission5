@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 using NewMission5.Models;
 
 namespace NewMission5.Controllers;
-// Comment
+
 public class HomeController : Controller
 {
     public IActionResult Index()
