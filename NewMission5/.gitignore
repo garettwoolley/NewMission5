@@ -1,0 +1,17 @@
+## Build outputs
+bin/
+obj/
+
+## Rider / JetBrains
+.idea/
+*.sln.iml
+
+## User-specific
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+## OS junk
+.DS_Store
